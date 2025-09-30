@@ -1,0 +1,6 @@
+Flask
+requests
+fake-useragent
+pyfiglet
+termcolor
+colorama
